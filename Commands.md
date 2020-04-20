@@ -50,5 +50,5 @@
 
 
 ## Notes
-1 - Some websites require a username and password to download HD (720p or above) quality, ie CrunchyRoll  
-2 - This can be used to skip logging in on certain websites but will limit the download quality to 480p. ie CrunchyRoll
+**1 - **Some websites require a username and password to download HD (720p or above) quality, ie CrunchyRoll  
+**2 - **This can be used to skip logging in on certain websites but will limit the download quality to 480p. ie CrunchyRoll
