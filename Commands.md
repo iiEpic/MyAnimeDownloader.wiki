@@ -98,7 +98,7 @@ Both examples will attempt to download episodes 1-10 in *ALL* seasons of "One Pi
 To specify episodes 1-10 of a specific season please use [[--season]](#Season)
 
 ## Verbose
-**Usage:** Important Debugging Flag
+**Usage:** Important Debugging Flag  
 **Example:** `python __main__.py -i https://www.wcostream.com/anime/one-piece-english-subbed-episodes -rn 1-10 -v`  
 **Example:** `python __main__.py -i "One Piece" --range 1-10 --verbose`  
 Both examples will attempt to download episodes 1-10 in *ALL* seasons of "One Piece" and log all important information to a `.log` file for further investigation if a problem occurs
