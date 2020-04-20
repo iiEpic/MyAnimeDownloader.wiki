@@ -5,7 +5,7 @@
 | -i | [--input](#input) | Inputs the URL |
 | -h | [--help](#help) | Displays help message |
 | N/A | [--version](#version) | Displays the version and exits |
-| -p | [--password](#password) | Indicates password for website that requires login<sup>[[1]](#Side%20Notes)</sup> |
+| -p | [--password](#password) | Indicates password for website that requires login<sup>[[1]](#Notes)</sup> |
 | -u | [--username](#username) | Indicates username for website that requires login |
 | -r | [--resolution](#resolution) | Inputs the resolution to look for |
 | -l | [--language](#language) | Selects the language for the show |
@@ -49,5 +49,5 @@
 ## Exclude
 
 
-## Side Notes
+## Notes
 1
