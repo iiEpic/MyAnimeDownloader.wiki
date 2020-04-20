@@ -5,6 +5,7 @@
 * [includeShowDesc](#includeShowDesc)
 * [saveDownloadLocation](#saveDownloadLocation)
 * [saveFormat](#saveFormat)
+* [saveShowURL](#saveShowURL)
 * [seasonPadding](#seasonPadding)
 * [useKnownDownloadLocation](#useKnownDownloadLocation)
 
@@ -43,6 +44,12 @@ This variable is used in conjunction with `useKnownDownloadLocation`
 **If** `includeShowDesc` **is set to true, this MUST contain** `{desc}` **in order to properly work.**  
 The example above would save my show as `Anime Name-Season01Episode01-Awesome Description`  
 There is no set way to save a file, the only thing this variable needs is `{show} {season} {episode}`
+
+### saveShowURL
+**Default Value**: `true`  
+**Usage**: Setting this variable will save the URL to download a show.  
+**Example**: `"saveShowURL": true`  
+This will allow the user to use `python __main__.py -i "My Show Name" -n` and download the newest episode of their show without having to open the browser
 
 ### seasonPadding
 **Default Value**: `2`  
