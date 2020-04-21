@@ -17,6 +17,7 @@
 | -rn | [--range](#range) | Indicates what episodes to download |
 | -v | [--verbose](#verbose) | Important Debugging Flag |
 | -x | [--exclude](#exclude) | Indicates what videos should not be downloaded |
+| N/A | [--search](#search) | Search for an anime/cartoon url |
 
 ## Input
 **Usage:** Required argument to tell the script what to download.  
@@ -108,6 +109,11 @@ Both examples will attempt to download episodes 1-10 in *ALL* seasons of "One Pi
 **Example:** `python __main__.py -i https://www.wcostream.com/anime/one-piece-english-subbed-episodes -n -x ova,movie`  
 **Example:** `python __main__.py -i "One Piece" -n -x ova,movie`  
 Both examples will attempt to download the newest episode of "One Piece" that doesn't contain "OVA" or "Movie" in the title
+
+## Search
+**Usage:** Search for an anime/cartoon url  
+**Example:** `python __main__.py --search`  
+Use only the argument `--search` to access the search function. Follow the steps after running the above example command
 
 ## Notes
 **1** - Some websites require a username and password to download HD (720p or above) quality and you must use both the `-u` and `-p` arguments when it is required. ie CrunchyRoll  
