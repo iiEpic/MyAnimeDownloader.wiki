@@ -113,7 +113,8 @@ Both examples will attempt to download the newest episode of "One Piece" that do
 ## Search
 **Usage:** Search for an anime/cartoon url  
 **Example:** `python __main__.py --search`  
-Use only the argument `--search` to access the search function. Follow the steps after running the above example command
+Use only the argument `--search` to access the search function. Follow the steps after running the above example command  
+If the user wants to search all anime/cartoon shows that start with a character, use `^`. For example all shows that start with `A`, the user will type `^a`
 
 ## Notes
 **1** - Some websites require a username and password to download HD (720p or above) quality and you must use both the `-u` and `-p` arguments when it is required. ie CrunchyRoll  
