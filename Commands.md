@@ -121,6 +121,7 @@ If the user wants to search all anime/cartoon shows that start with a character,
 **Usage:** Opens the GUI for this script  
 **Example:** `python __main__.py --gui`  
 This argument is to provide the user with a GUI for this script.  
+The GUI will not be updated with the newest features that come out until tested thoroughly from the Command Line first  
 As of, `v2020.04.22.2` it is still in testing!
 
 ## Notes
