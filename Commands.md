@@ -18,6 +18,7 @@
 | -v | [--verbose](#verbose) | Important Debugging Flag |
 | -x | [--exclude](#exclude) | Indicates what videos should not be downloaded |
 | N/A | [--search](#search) | Search for an anime/cartoon url |
+| N/A | [--gui](#gui) | Opens the GUI for this script |
 
 ## Input
 **Usage:** Required argument to tell the script what to download.  
@@ -115,6 +116,12 @@ Both examples will attempt to download the newest episode of "One Piece" that do
 **Example:** `python __main__.py --search`  
 Use only the argument `--search` to access the search function. Follow the steps after running the above example command  
 If the user wants to search all anime/cartoon shows that start with a character, use `^`. For example all shows that start with `A`, the user will type `^a`
+
+## GUI
+**Usage:** Opens the GUI for this script  
+**Example:** `python __main__.py --gui`  
+This argument is to provide the user with a GUI for this script.  
+As of, `v2020.04.22.2` it is still in testing!
 
 ## Notes
 **1** - Some websites require a username and password to download HD (720p or above) quality and you must use both the `-u` and `-p` arguments when it is required. ie CrunchyRoll  
