@@ -5,6 +5,7 @@
 * [includeShowDesc](#includeShowDesc)
 * [saveDownloadLocation](#saveDownloadLocation)
 * [saveFormat](#saveFormat)
+* [saveSearchToCache](#saveSearchToCache)
 * [saveShowURL](#saveShowURL)
 * [seasonPadding](#seasonPadding)
 * [useKnownDownloadLocation](#useKnownDownloadLocation)
@@ -44,6 +45,12 @@ This variable is used in conjunction with `useKnownDownloadLocation`
 **If** `includeShowDesc` **is set to true, this MUST contain** `{desc}` **in order to properly work.**  
 The example above would save my show as `Anime Name-Season01Episode01-Awesome Description`  
 There is no set way to save a file, the only thing this variable needs is `{show} {season} {episode}`
+
+### saveSearchToCache
+**Default Value**: `true`  
+**Usage**: Setting this variable will save the searches conducted to `cache.json` inside the `Resources` folder.  
+**Example**: `"saveSearchToCache": true`  
+This will allow the user to use `python __main__.py -i "My Show Name"` for any previous show they have searched for.
 
 ### saveShowURL
 **Default Value**: `true`  
