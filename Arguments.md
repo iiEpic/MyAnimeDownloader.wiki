@@ -1,4 +1,4 @@
-# Commands
+# Arguments
 ## Available arguments
 | Short | Long | Description |
 |-|-|-|
